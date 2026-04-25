@@ -76,4 +76,5 @@ export const RESOLVERS: Record<string, ResolverFn> = {
   QUESTION_LOG: generateQuestionLog,
   INLINE_TUNE_FEEDBACK: generateInlineTuneFeedback,
   MAKE_PDF_SETUP: generateMakePdfSetup,
+  SETUP_HOST_FLAG: (ctx) => `--host ${ctx.host}`,
 };
